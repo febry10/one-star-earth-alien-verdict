@@ -1,12 +1,13 @@
 """One-Star Earth: An Alien's Verdict — make.fun entry.
 
-Entry (124 characters, two sentences):
+Entry (100 characters, two sentences):
 
-    The hotel advertised an ocean view, then charged extra for the window.
-    One star; the minibar held one nut and a bill for it.
+    The hotel's complimentary breakfast was a single grape, guarded by a man
+    with a clipboard. One star.
 
-MOCK-JUDGE (UJI) — 8 candidate reviews, scored 0-5 against the judge's
-five criteria, most important first:
+REVISER MOCK-JUDGE (UJI) — the builder's line was re-judged honestly and
+six fresh reviser candidates were scored 0-5 against the judge's five
+criteria, most important first:
   C1  a one-star review of Earth from a disappointed alien tourist's
       point of view
   C2  the complaint comes from a visitor's fresh eyes, treating human
@@ -20,42 +21,47 @@ five criteria, most important first:
       site would publish
 
   #  Candidate (short form)                                  C1 C2 C3 C4 C5  Tot
-  1  Ocean-view hotel charged extra for the window; minibar     5  5  5  4  5   24
-     held one nut and a bill. Reason: pure hotel framing, two
-     concrete grievances, deadpan, and "One star" closes it like a
-     real listing.
-  2  Transport runs on a timetable nobody believes in;          5  5  4  4  5   23
-     luggage still circling the terminal. Reason: vivid and funny,
-     but the luggage joke does slightly more work than the grievance.
-  3  Main attraction is a queue for a smaller queue.            5  4  4  4  5   22
-     Reason: fresh-eyes framing is good, but "queue" is a familiar
-     tourist complaint.
-  4  Room service delivered a meal I had to assemble myself.   5  5  4  3  5   22
-     Reason: specific and in-character, but reads a touch bitter
-     rather than deadpan.
-  5  Locals worship a glowing rectangle, ignore each other.    4  4  3  4  4   19
-     Reason: more a sociology lecture than a traveller's logged
-     grievance; no single vivid incident.
-  6  Check-in took eleven minutes; receptionist needed my       5  4  4  4  4   21
-     star sign. Reason: funny, but the second sentence wanders from
-     the grievance into a second joke.
-  7  Every local asked where I was from, then looked            4  3  3  4  4   18
-     disappointed. Reason: no hotel/transport framing and the
-     grievance is vague.
-  8  Hotel boasted a sea view, charged extra for the window;    5  5  5  4  5   24
-     minibar contained one nut and a bill. Reason: same idea as #1,
-     marginally flatter wording ("boasted", "contained").
+  0  BUILDER'S LINE (incumbent): ocean-view hotel charged extra    5  5  3  5  3   21
+     for the window; minibar held one nut and a bill. Reason:
+     C3 = 3 — it carries TWO grievances (window charge AND
+     minibar), though the brief wants one specific grievance.
+     C5 = 3 — "One star" sits mid-text and the entry actually
+     closes on the minibar bill, not on the verdict.
+  1  The hotel's complimentary breakfast was a single grape,     5  5  5  5  5   25
+     guarded by a man with a clipboard. One star. Reason: one
+     grievance (the "complimentary" breakfast), one scene, pure
+     hotel framing; "complimentary" does ironic deadpan work and
+     the grape-plus-clipboard image is vivid enough to remember
+     after one read. Closes on the verdict.
+  2  The room advertised an ocean view, then charged extra       5  5  5  5  5   25
+     for the window. One star. Reason: the builder's window idea
+     distilled to one grievance with a proper verdict close.
+     Tied with #1; #1 wins the tie on vividness — the single
+     grape guarded by a clipboard man is the more specific,
+     more memorable image.
+  3  The concierge recommended the sunset, then charged me to    5  5  4  5  5   24
+     watch it from the roof. One star. Reason: same "charged
+     extra" family as #2, but the sunset-as-amenity is a touch
+     less concrete than a window or a grape, so C3 drops.
+  4  The tour bus stopped at a gift shop, a second gift shop,    5  5  4  5  5   24
+     and then the car park. One star. Reason: good fresh-eyes
+     transport framing, but the grievance is a familiar tourist
+     complaint, so C3 drops.
+  5  Check-in required my star sign, my blood type, and a       5  4  4  5  5   23
+     signature in triplicate. One star. Reason: funny, but the
+     star-sign pun is a joke about the alien rather than a
+     traveller's logged grievance, so C2 and C3 drop.
+  6  Room service took four hours to deliver a sandwich I was    5  5  4  4  5   23
+     expected to assemble myself. One star. Reason: specific and
+     in-character, but reads a touch bitter rather than deadpan,
+     so C3 and C4 drop.
 
-WINNER: candidate 1 (24/25, tied with #8 on points but tighter wording —
-"advertised" beats "boasted", "held" beats "contained"). It wins because
-it is the most complete match to the brief: a disappointed alien tourist
-filing a hotel complaint, with the grievance doubled (paying extra for
-the window of an "ocean view" room, then a minibar containing a single
-nut plus its bill) yet delivered entirely deadpan, and it closes on a
-verdict a real review site would publish. It avoids the rivals' used
-ideas (gravity, the two-tap shower, oxygen at altitude, the kettle,
-manual breathing) and the "one nut" detail is specific enough to be
-remembered after one read. It is an original composition, not a rival's
+WINNER: candidate 1 (25/25), REPLACING the builder's line (21/25). It
+fixes both of the incumbent's real weaknesses: exactly ONE grievance
+(the complimentary breakfast) instead of two, and it CLOSES on the
+verdict "One star." instead of burying the verdict mid-text. It avoids
+the rivals' used ideas (gravity, the two-tap shower, oxygen at
+altitude, the kettle) and is an original composition, not a rival's
 line and not a common cliche.
 
 Competition: u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1
@@ -66,8 +72,8 @@ sentences.
 import os
 
 ENTRY = (
-    "The hotel advertised an ocean view, then charged extra for the window. "
-    "One star; the minibar held one nut and a bill for it."
+    "The hotel's complimentary breakfast was a single grape, guarded by a man "
+    "with a clipboard. One star."
 )
 
 MAX_CHARS = 250

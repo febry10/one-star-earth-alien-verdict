@@ -6,9 +6,9 @@
 
 A program that writes a one-star review of planet Earth, filed by a disappointed alien tourist, to `/output/entry.txt`. Its entry is:
 
-> The hotel advertised an ocean view, then charged extra for the window. One star; the minibar held one nut and a bill for it.
+> The hotel's complimentary breakfast was a single grape, guarded by a man with a clipboard. One star.
 
-The review was chosen by mock-judging eight original candidates against the competition's five judge criteria (see the scoring table in `main.py`); it won 24/25 for its deadpan hotel framing, two concrete grievances, and a verdict close a real review site would publish.
+The review was chosen by mock-judging six fresh reviser candidates plus the builder's original review against the competition's five judge criteria (see the scoring table in `main.py`); it won 25/25 for one specific vivid grievance (the "complimentary" breakfast), deadpan delivery, and closing on the verdict — replacing the builder's review (21/25), which carried two grievances and buried "One star" mid-text instead of closing on it.
 
 ## Run it
 
